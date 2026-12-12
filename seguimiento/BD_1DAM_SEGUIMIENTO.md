@@ -14,7 +14,7 @@
   - La planificación preveía 6 preguntas de comprensión y 8 técnicas por caso. El PDF entregado del caso 01 contiene 5 preguntas A y 8 B (13 en total); los casos 02 y 03 quedan por verificar.
 - **Entregas recibidas de estos tres casos: 1/3.**
 - **Casos corregidos: 1/3 (primera entrega).**
-- **Rendimiento observado:** identificación básica correcta de entidades, atributos y cardinalidades máximas; omisiones de relaciones, mínimos y justificación; identificación dependiente todavía no demostrada. Evaluación limitada a una entrega.
+- **Rendimiento observado:** caso 01 con aciertos básicos y omisiones de relaciones, mínimos y justificación. Refuerzo focalizado posterior: cardinalidades mínimas y máximas correctas en dos casos breves, distinción ED/ID correcta, con omisión de la conclusión y clave compuesta en la primera pregunta. Pendiente comprobar transferencia a enunciados extensos.
 
 ## Criterios de corrección (observación basada en respuestas)
 
@@ -47,7 +47,7 @@ Se evaluará cada apartado en escala **0–3**:
 **Regla de rigor**: no se actualizará una puntuación sin leer el archivo de respuestas correspondiente. No se comunicarán conclusiones de capacidad general, diagnósticos, ni pronósticos categóricos a partir de pocas prácticas.
 
 ## Próxima actuación
-Revisar las omisiones del caso 01 y recibir las entregas de los casos 02 y 03. Mantener la fase de comprensión; no comenzar diagramas Chen sin autorización.
+Completar la respuesta 1 del refuerzo y comprobar la transferencia de los conceptos en el caso 02; revisar las omisiones de relaciones y restricciones del caso 01. Recibir los casos 02 y 03. Mantener la fase de comprensión; no comenzar diagramas Chen sin autorización.
 
 ## Política de evaluación acordada
 
@@ -76,3 +76,16 @@ Fuente: PDF cumplimentado del caso de climatización, 4 páginas. 12/13 contesta
 | B8 | Parcial | Enumera temas relevantes y menciona conservación de avisos; no desarrolla seis restricciones verificables. |
 
 **Prioridades:** responder todos los verbos de cada pregunta (identificar, explicar, justificar, ejemplificar); expresar mínimos y máximos en ambos sentidos; localizar los seis vínculos; diferenciar dependencia de existencia e identificación; redactar reglas completas. La inferencia sobre participación mínima aparece correctamente en A5 y B5, pero no se aplica sistemáticamente. No se observan contradicciones materiales explícitas con el enunciado; predominan omisiones. No se puede afirmar progreso longitudinal hasta comparar otra entrega. Se recomienda revisar B3, B6, B7 y B8 antes del siguiente caso, sin crear nuevos ejercicios ni dibujar Chen.
+
+## Refuerzo focalizado — Dependencias y cardinalidades (12/12/2026)
+
+Fuente: PDF cumplimentado de refuerzo, 3 páginas, 4 preguntas. Todas contestadas; 3 completas y 1 parcial. Escala por pregunta 0–3, con igual peso: 11/12 (9,2/10 orientativo, no nota oficial). Los ejemplos resueltos estaban disponibles en el propio documento; la autonomía no es verificable y el ejercicio es más breve y guiado que el caso empresarial 01. No modifica retrospectivamente su evaluación ni el contador 1/3 de casos principales.
+
+| Pregunta | Puntos | Evidencia |
+|---|---:|---|
+| 1 — Factura/línea, ED e ID | 2/3 | Reconoce y justifica ambas dependencias. Omite declarar LÍNEA débil y explicitar la combinación identificador de factura + número de línea. |
+| 2 — Línea con código propio | 3/3 | ED permanece, ID desaparece, entidad fuerte; justifica los tres correctamente. |
+| 3 — Departamento/empleado | 3/3 | Pares (0,N) y (1,1), relación 1:N y justificaciones correctas. |
+| 4 — Curso/estudiante | 3/3 | Pares (1,N) y (0,N), relación N:M y justificaciones correctas; redacción final mejorable. |
+
+**Comparación con caso 01:** en B7 no había respuesta sobre identificación dependiente; aquí distingue ED e ID y explica la variante con identificador propio, pero aún omite la clave compuesta explícita en P1. En B4 omitía mínimos; aquí los cuatro mínimos y cuatro máximos de P3/P4 son correctos, junto con las dos cardinalidades generales. Mejora observada en ejercicios breves con apoyo de ejemplos; no permite afirmar dominio en casos extensos ni autonomía. Persiste la necesidad de responder todas las partes de la pregunta y revisar la redacción. No se han reevaluado la extracción global de relaciones ni las restricciones empresariales. Próximo paso: completar P1 y continuar con caso 02, sin diagramas ni nuevos ejercicios.
