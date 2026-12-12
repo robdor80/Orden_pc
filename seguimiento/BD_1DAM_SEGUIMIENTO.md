@@ -1,13 +1,13 @@
 # Seguimiento técnico — Bases de Datos (1.º DAM)
 
-> **Uso**: registro de evaluación objetiva para la persona adulta responsable del seguimiento.  
-> **Privacidad**: este repositorio es **público** en GitHub. Este archivo no incluirá datos personales identificables, dificultades íntimas ni evaluaciones individuales detalladas mientras no se cambie a privado.
+> **Uso**: registro objetivo de resultados académicos de los casos prácticos para seguimiento familiar.  
+> **Transparencia**: el repositorio es público. Se registrarán aciertos, errores, omisiones, justificaciones incorrectas, grado de autonomía y progresos con evidencia concreta, **sin maquillar el rendimiento** ni atribuir capacidades no demostradas. No se incluirán datos ajenos a la evaluación académica.
 
 ## Estado al 12 de diciembre de 2026
 
 - Programa: comprensión de enunciados empresariales y extracción de requisitos para modelo E/R (Chen).
 - Referencias de nivel: UD2 de diseño conceptual y enunciados empresariales tipo examen proporcionados.
-- Bloque de prácticas: casos 01–03 (tres documentos Word editables, sin esquemas).
+- Bloque de prácticas: casos 01–03 (tres documentos Word editables, sin diagramas).\n  - Caso 01: empresa de mantenimiento de climatización — avisos, técnicos y actuaciones.\n  - Caso 02: distribuidora alimentaria — pedidos, proveedores, inventarios.\n  - Caso 03: centro de formación para empresas — cursos, ediciones, inscripciones y certificados.\n  - Cada caso tiene 6 preguntas de comprensión lectora general y 8 de extracción de requisitos para E/R.
 - **Entregas recibidas de estos tres casos: 0/3.**
 - **Casos corregidos: 0/3.**
 - **Nivel real de rendimiento observado: NO EVALUABLE** hasta recibir las respuestas. No atribuir aciertos, errores, porcentajes ni diagnósticos sin evidencia.
@@ -43,4 +43,10 @@ Se evaluará cada apartado en escala **0–3**:
 **Regla de rigor**: no se actualizará una puntuación sin leer el archivo de respuestas correspondiente. No se comunicarán conclusiones de capacidad general, diagnósticos, ni pronósticos categóricos a partir de pocas prácticas.
 
 ## Próxima actuación
-Recibir los .docx cumplimentados, identificar omisiones y errores según evidencia textual, dar retroalimentación pedagógica para el alumno y mantener aquí solo datos agregados no identificativos mientras el repositorio continúe público.
+Recibir los .docx cumplimentados, identificar omisiones y errores según evidencia textual, dar retroalimentación pedagógica para el alumno y publicar aquí la evaluación académica concreta y verificable de cada entrega, diferenciando errores de lectura, expresión escrita y modelado; no presentar conjeturas como resultados.
+
+## Política de evaluación acordada
+
+- **Comunicación al alumno:** tono respetuoso, corrección individual, refuerzo de aciertos reales, pistas concretas para que detecte sus errores y nuevas actividades adaptadas.
+- **Registro en este `.md`:** evaluación estrictamente factual y completa; anotar lo que resolvió correctamente, lo que omitió y por qué cada respuesta falla, aunque el rendimiento sea bajo. No inflar notas ni conclusiones para resultar amable.
+- **Sin resultados ficticios:** hasta que se reciban los documentos respondidos no hay puntuaciones ni diagnósticos. La falta de una entrega no equivale a suspenso.
