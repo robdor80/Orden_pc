@@ -7,7 +7,11 @@
 
 - Programa: comprensión de enunciados empresariales y extracción de requisitos para modelo E/R (Chen).
 - Referencias de nivel: UD2 de diseño conceptual y enunciados empresariales tipo examen proporcionados.
-- Bloque de prácticas: casos 01–03 (tres documentos Word editables, sin diagramas).\n  - Caso 01: empresa de mantenimiento de climatización — avisos, técnicos y actuaciones.\n  - Caso 02: distribuidora alimentaria — pedidos, proveedores, inventarios.\n  - Caso 03: centro de formación para empresas — cursos, ediciones, inscripciones y certificados.\n  - Cada caso tiene 6 preguntas de comprensión lectora general y 8 de extracción de requisitos para E/R.
+- Bloque de prácticas: casos 01–03 (tres documentos Word editables, sin diagramas).
+  - Caso 01: empresa de mantenimiento de climatización — avisos, técnicos y actuaciones.
+  - Caso 02: distribuidora alimentaria — pedidos, proveedores, inventarios.
+  - Caso 03: centro de formación para empresas — cursos, ediciones, inscripciones y certificados.
+  - Cada caso tiene 6 preguntas de comprensión lectora general y 8 de extracción de requisitos para E/R.
 - **Entregas recibidas de estos tres casos: 0/3.**
 - **Casos corregidos: 0/3.**
 - **Nivel real de rendimiento observado: NO EVALUABLE** hasta recibir las respuestas. No atribuir aciertos, errores, porcentajes ni diagnósticos sin evidencia.
